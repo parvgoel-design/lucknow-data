@@ -67,21 +67,6 @@
   "stage": "Detected"
  },
  {
-  "name": "Taj Palace Opens",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Taj Palace Opens in Lucknow - https://safariindia.com/",
-  "source": "https://safariindia.com/",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGbFNfcG1FMnY4OW9kYUZZd013SVlTUGNHQTRBMGhBUS1WRWlJS1ZiUDFPbjJCcEEtOHdXNlpfSVZHOGtJeFBxbENlUkdwaWZBT2dnVHpnV0NCeEF0Ry1LZTJR?oc=5",
-  "date": "Thu, 26 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Taj%20Palace%20Opens%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
   "name": "UP Khadi Mahotsav",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -94,6 +79,21 @@
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVVhZlM0NG4zOHIyTEtlWS1NVHd2dWtSWDl1ckNPV25Vb1ctdHFlaVYweFRKZmZJSDhDekk2RFdnclpKRmJYd3h0cE14UnZlZUZuRWxid3NsLXhHQ0FTM0wxY1V6ZzRMUW1hM3laY3dkNDFDTVhzMlZZQkkyUlBCR3ZSZnNvcnMyMTBRNXRDSGxycW5IMFJDUnF5bjFwckhjT3J0QjVDd05xd9IBrwFBVV95cUxPV1VoTld6RWVQZndQQ0E3Slcwb3RDY3phdkcwOFE5YkE1QzljNGJVYTNNUUpPUjFMT010Y1hTZ2cyZmFTU2xKSG9HS1dyblVHNUJ1Tk5BVUlqUXl4Mm1ENXRyNDJZMlNrSzVvQTRybXZZTk5qQWJCUDFZUnZ5UkxGeENyaDhnQ0gwYnV6YWhoQ1lQdVh5NUpWWF9zQUhUNFlvUjI0WmdMMl9sa1dyd19J?oc=5",
   "date": "Sat, 28 Nov 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=UP%20Khadi%20Mahotsav%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "Taj Palace Opens",
+  "category": "General retail / office",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "Taj Palace Opens in Lucknow - https://safariindia.com/",
+  "source": "https://safariindia.com/",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGbFNfcG1FMnY4OW9kYUZZd013SVlTUGNHQTRBMGhBUS1WRWlJS1ZiUDFPbjJCcEEtOHdXNlpfSVZHOGtJeFBxbENlUkdwaWZBT2dnVHpnV0NCeEF0Ry1LZTJR?oc=5",
+  "date": "Thu, 26 Nov 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Taj%20Palace%20Opens%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -119,10 +119,10 @@
   "budget": "",
   "space": "",
   "locality": "Gomti Nagar",
-  "signal": "Hilton Hotels & Resorts Debuts in Lucknow with Hilton Lucknow Gomti Nagar - Stories From Hilton",
-  "source": "Stories From Hilton",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaGRILVd4UUJHbThrV25yVy1rVlNRZ0VrWTlEQVE3WE96TGlQUmtjOE9DTkUyXzJmcG5yNS1uYXl3a2dTODQ4MTF1Z0JCRW95MG1Cci1ydTBfeXBFVW1GRTZ5elhMUXY1TTRSRUlXVmJzYzVzQnIwVGlrVHpyUV9lbC0wNkIwMzA?oc=5",
-  "date": "Mon, 07 Dec 2026",
+  "signal": "Hilton Hotels & Resorts Debuts in Lucknow with Hilton Lucknow Gomti Nagar - HospiBuz",
+  "source": "HospiBuz",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcXY3dl94a052TWtwcE9BX0pYbUh0WTFhMk10VFQ2RmFPUW9wY0JTNW1fN2EwREY2MXc4bDlpVDR6RWlNblh2Q0pYUlltdkJZTXl6MDNWUDJiMFJGamJOZnoxOHdyV0Fxc005T3puNGcyeWdoaldqQUN1VHdyb0ZWbUNkQmJGYWV6eVQyRW5LU05JVWtGV0hyZlFqc1pGMEQwRHlZWUZXMFo0dFVRVUtPQ2ktV3NZTnBvWDlfUm94NE_SAcABQVVfeXFMTXF2N3ZfeGtOdk1rcHBPQV9KWG1IdFkxYTJNdFRUNkZhT1FvcGNCUzVtXzdhMERGNjF3OGw5aVQ0ekVpTW5YdkNKWFJZbXZCWU15ejAzVlAyYjBSRmpiTmZ6MTh3cldBcXNNOU96bjRnMnlnaGpXakFDdVR3cm9GVm1DZEJiRmFlenlUMkVuS1NOSVVrRldIcmZRanNaRjBEMER5WVlGVzBaNHRVUVVLT0NpLVdzWU5wb1g5X1JveDRP?oc=5",
+  "date": "Tue, 08 Dec 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hilton%20Hotels%20%26%20Resorts%20Debuts%20expansion%20real%20estate",
   "stage": "Detected"
  },
@@ -142,18 +142,18 @@
   "stage": "Detected"
  },
  {
-  "name": "NACOF Chairman Ram Iqbal authors Book on Sri Vidya",
+  "name": "India’s Sugar Production Rises 41%",
   "category": "General retail / office",
   "city": "Lucknow",
   "person": "",
   "budget": "",
   "space": "",
   "locality": "Lucknow",
-  "signal": "NACOF Chairman Ram Iqbal authors Book on Sri Vidya - Indian Cooperative",
+  "signal": "India’s Sugar Production Rises 41% in Two Months of Season - Indian Cooperative",
   "source": "Indian Cooperative",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWFQxS0J5R2VVb2hxRzktQjF1bjhjYTBYLXpoS0g4LXZBcXBUWUprdW9GQ3BIMzRsVUhZWVBtZVd2U1BsdEhzcWd1dVNvelYyZ204MXRxMlk4V1puZXZnUlREYllXU0YzemxSTUFkMXQxZHZDNnJBWFpkczQ3NC16b21tTTlSZlE4UWZhdWNnaW1IYVAyQkNuUjBDMzIxY21fN1NEeVQxSjM?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObk1tdGRRQXI1LXBQRnBmWXhITWpjSl90UkdILUh3b3Y2VWdUOVZ2WHdWR0VzY2NlQ2dYMWtUX19ydlZ6b0ppQjRkanlucGpCamJOeHV5dmgyS2ZURFN2UHM5dXBQWnduekpQVjlwUGVTdlp3ZHNIbDN2VkY2dzBCSy1YeWFGbkE5Z0R5MlQxVmhiUXlEZFRRSHg4OGpLR1BybHhUcmhqQ0d3RlZubTFnXw?oc=5",
   "date": "Wed, 02 Dec 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=NACOF%20Chairman%20Ram%20Iqbal%20authors%20Book%20on%20Sri%20Vidya%20expansion%20real%20estate",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=India%E2%80%99s%20Sugar%20Production%20Rises%2041%25%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -217,6 +217,21 @@
   "stage": "Detected"
  },
  {
+  "name": "P N Gadgil Jewellers",
+  "category": "Jewellery",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "P N Gadgil Jewellers plans 10 new stores in Q3FY27 across two formats - scanx.trade",
+  "source": "scanx.trade",
+  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR09qdjRIMjZZMmxiOFZ1VzJUVk5QXzE0VFRyYmxoN0hRT0FCWGYwVURxLWY5OWVQRUV6OGRNQ2NhQmYtZ1VwTlF1N195VzY4dmlOZ2VrcG5BWXl5cVJVeEQtUkZuMnpRLXdTRXZaN0ZaWVV3TG95YXdNUldUNlYxcl9yd2lCR2g1blBBeUFJUGduREpIbm85UHdRbzlJaG1NV1U2NEoyYUVwMmV5Z0oySzlPTTJsaGNad3VNNE82LXo?oc=5",
+  "date": "Tue, 08 Dec 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=P%20N%20Gadgil%20Jewellers%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
   "name": "PNG Jewellers",
   "category": "Jewellery",
   "city": "Lucknow",
@@ -232,6 +247,21 @@
   "stage": "Detected"
  },
  {
+  "name": "P N Gadgil Jewellers Plans 10 New Retail Stores",
+  "category": "Jewellery",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "P N Gadgil Jewellers Plans 10 New Retail Stores in Q3 FY27; Shares Rise 0.98% - HDFC Sky",
+  "source": "HDFC Sky",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0X29rRkdfQzY2YmttZl84Z1RJeGQ3WlE2UzJ3QzhpREZ6NWdJRjZUZGZGUGJHVGRpLVZTb1UzMm1BSF9jY1Y1NHRkRG45aEhDQmZzRE02Tmh2dUtRR1dnOXE3N1NrdEdCT1hTYjNyLUcxeDd1Snc?oc=5",
+  "date": "Tue, 08 Dec 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=P%20N%20Gadgil%20Jewellers%20Plans%2010%20New%20Retail%20Stores%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
   "name": "Bazaar To Browser",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -244,21 +274,6 @@
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNllLS1dPbk1QOGJNQjcwRWlxSVM4emlNcjVSaXROdzlveXd1S0kwTkl0bGV4WWt4SjlHTUhLRTVyZi1YRi1MM0toMlQ5V2gwYU0tZjRrMnNXMnVvLUhlTUk2WEtIbEtPQXgxakVkN0ZNbnZydk8tbl9mWVVBdlFHam1qSm1SaFdROTdBeUlSa19yUDJoQnlfTEd1WnUxczRoT3NSUnFfanc0ZHlfRkpSMk0td214cUlndS10ZlV2TGY3bUVFOGg3dlR30gHPAUFVX3lxTE1JQUd4Vk1nRl95NGltQ2pYZUxtUFJ3b3FTUmZkWU9jbVhVT3VFX2Q1X3ZuWUpET2dhZjFNU2tqSzlGRWkxTk9GVWtGVjRRNHJwdlRyTmt1a1puM2I0S3U0TnZENWo5LXFseWl4ejJIOFh1VUlBSmNYZzIxMDBha25mM0VlMFhVdUVIUXpybGtXa2VQNHd6ZC11TEFCWDhNNUpIUWVGeTRsejhtZGp1YUt2eW1hdHo0amRGMGxqQ2hfcGhKMy1HN05oUEVqd0w5NA?oc=5",
   "date": "Sun, 01 Nov 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Bazaar%20To%20Browser%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
-  "name": "Baazar Style Retail",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Baazar Style Retail opens Begusarai store, total reaches 293 - scanx.trade",
-  "source": "scanx.trade",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFdwYU9WNVRyNHlvUjVPQWFnU2FYVjM2cFV2aERJSFJzRksyc2MzZnlZQ2VGT3Nsc3RsVUhsX1JiVkRqOVdkZFZRQ2wxZ0V2d0piZWhsam5qZUpsTS0tVkJaMjNSbi1DOTgycHdHNXlzTnBoUTNBNXNzc2s3N3V5QWY5X3RJTE1McG40RHg1cm9ZYVBId1lDODhrOVVaT2MxbmctLUg2N05zbl9leF9SYg?oc=5",
-  "date": "Wed, 04 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Baazar%20Style%20Retail%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -352,21 +367,6 @@
   "stage": "Detected"
  },
  {
-  "name": "A complete list of dry days",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "A complete list of dry days in India in 2026 - Condé Nast Traveller India",
-  "source": "Condé Nast Traveller India",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUFg4RTU4aEp2VkVSWDJSNHQzNzZMMWhLYTJPZjBXYXdLYkdDcmxVanBYU3VsQWtrLXhkcmtJV2htdW5TbnJJMXJ6LWM3SE9FVXg1RWVOSndFWnZQeEMwZkRiM3pSWVNNWlVKbVpfeTdiaXVxd1E?oc=5",
-  "date": "Mon, 30 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=A%20complete%20list%20of%20dry%20days%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
   "name": "Retail Yatra comes to Lucknow on January 20, 2027",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -382,6 +382,21 @@
   "stage": "Detected"
  },
  {
+  "name": "A complete list of dry days",
+  "category": "General retail / office",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "A complete list of dry days in India in 2026 - Condé Nast Traveller India",
+  "source": "Condé Nast Traveller India",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0yUFg4RTU4aEp2VkVSWDJSNHQzNzZMMWhLYTJPZjBXYXdLYkdDcmxVanBYU3VsQWtrLXhkcmtJV2htdW5TbnJJMXJ6LWM3SE9FVXg1RWVOSndFWnZQeEMwZkRiM3pSWVNNWlVKbVpfeTdiaXVxd1E?oc=5",
+  "date": "Mon, 30 Nov 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=A%20complete%20list%20of%20dry%20days%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
   "name": "GIVA Raises ₹975 Cr Led By Multiples PE, Eyes 160 New Stores",
   "category": "Pharmacy / Health",
   "city": "Lucknow",
@@ -394,6 +409,21 @@
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc0dMZXpzS3NtajNTcjhkOG1zSnVoQ3FicWQ5eGdOdGI4dW5taTZVay1NUHhTVHpHVHZQRVRkeXVhSHBHRG9iVERfODhlTE1JaXVWMm9jdldzMF93TnZqN2VHaW1uNmdTazZieWduci1HRzFkanhKc2FucmlUcWtpZUVjMzRsWmF6ckNaVmNTWUlReEpNbUc5LXF6YVNOZEVB?oc=5",
   "date": "Tue, 03 Nov 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=GIVA%20Raises%20%E2%82%B9975%20Cr%20Led%20By%20Multiples%20PE%2C%20Eyes%20160%20New%20Stores%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "Baazar Style Retail",
+  "category": "General retail / office",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "Baazar Style Retail opens Begusarai store, total reaches 293 - scanx.trade",
+  "source": "scanx.trade",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeFdwYU9WNVRyNHlvUjVPQWFnU2FYVjM2cFV2aERJSFJzRksyc2MzZnlZQ2VGT3Nsc3RsVUhsX1JiVkRqOVdkZFZRQ2wxZ0V2d0piZWhsam5qZUpsTS0tVkJaMjNSbi1DOTgycHdHNXlzTnBoUTNBNXNzc2s3N3V5QWY5X3RJTE1McG40RHg1cm9ZYVBId1lDODhrOVVaT2MxbmctLUg2N05zbl9leF9SYg?oc=5",
+  "date": "Wed, 04 Nov 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Baazar%20Style%20Retail%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -442,6 +472,21 @@
   "stage": "Detected"
  },
  {
+  "name": "Retail India News",
+  "category": "General retail / office",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "Retail India News: Marks and Spencer Opens New Store in Jaipur - Indian Retailer",
+  "source": "Indian Retailer",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX3BxU18wR0ZXT0w5Qm1DT2xENjI2WW1DZFg3cVRQbmhvdFh0Z29TSkFUUmFuMXFQSGUzaXJTZ1NkaTcycHlxNjJReE0tMFp1QkhBT2x0V1VQYWpsc01WakhuNWIyOEozS2VaY3RHWTlTWEdiWnVoQmpjSFZfbktxVDFITS1kZE1TWUE4aDR0ME9zTG5Dd1h1YjBR?oc=5",
+  "date": "Wed, 14 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Retail%20India%20News%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
   "name": "IKEA thinks outside the 'big blue box' as shopping habits sh",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -457,21 +502,6 @@
   "stage": "Detected"
  },
  {
-  "name": "The Indian Garage Co Opens 22nd Store at Pacific Mall",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "The Indian Garage Co Opens 22nd Store at Pacific Mall in Jaipur - Indian Retailer",
-  "source": "Indian Retailer",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmh3MEZ6ZDltYkxoSmE3bUVXRGIzbVlEbWVLOUZpN3lpOHJybDUxSkhYNThFbGd3UVhxSWE1a0VhV0ItYkxDT2xwa1MzMk85LXRZSmMzS0pPZmp5VWlYYlI5aVdvVnEwcjRRd0FmcmN3ek9BTXlBcThkaXMzeV9MRk12X3BFZzktaG51c0dBWDgtUFk?oc=5",
-  "date": "Mon, 02 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=The%20Indian%20Garage%20Co%20Opens%2022nd%20Store%20at%20Pacific%20Mall%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
   "name": "New Shop Enters Bengaluru with 25 Stores Planned Next Quarte",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -484,21 +514,6 @@
   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVFpMbl9hdDJ5dmczbTY0anNxWFRSM1FqUVlSWjdBQkFpbTZtMF9VV25Gb1ZNcEtyNHc1QTRIRzE0VVc1bTVLMWlFcFh1YWlTY0c0VnlUMTAxcWtqUlQ2ZVlPOHZ2Z0Y1WGNZRjZLQjFFV0poQmxQajZoaVlaNzlUZnQzZkloZ2FNZUdYNHE4VVFnLWM2TmNwN05ubE9ITTAyQmxNbVk5Q2U2ZzRZdC1YaEQydw?oc=5",
   "date": "Wed, 18 Nov 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=New%20Shop%20Enters%20Bengaluru%20with%2025%20Stores%20Planned%20Next%20Quarte%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
-  "name": "Aadyam Handmade Opens New Store at Ireo Boulevard, Gurugram",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Aadyam Handmade Opens New Store at Ireo Boulevard, Gurugram with Brand Ambassador Sobhita Dhulipala - Local Samosa",
-  "source": "Local Samosa",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcnpIczF5SnJQTkxkYU8yMXNPYUlRWmJCMzdVVHVJRVNIbFA3ZTYyTEZCTzE1aXVKLUM2UjN5dE1RVnlOaWV3aVVuUW9fZUZFeGpzSUY3NERabVExWXg0ZzNNY1ZHZURqU0d6T2M3M1JlM1NWVnNFbDZWZTlPeWxwM3FvQnppTXVGN2p1dVJB0gGOAUFVX3lxTE5yekhzMXlKclBOTGRhTzIxc09hSVFaYkIzN1VUdUlFU0hsUDdlNjJMRkJPMTVpdUotQzZSM3l0TVFWeU5pZXdpVW5Rb19lRkV4anNJRjc0RFptUTFZeDRnM01jVkdlRGpTR3pPYzczUmUzU1ZWc0VsNlZlOU95bHAzcW9CemlNdUY3anV1UkE?oc=5",
-  "date": "Thu, 29 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aadyam%20Handmade%20Opens%20New%20Store%20at%20Ireo%20Boulevard%2C%20Gurugram%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -547,6 +562,21 @@
   "stage": "Detected"
  },
  {
+  "name": "The Indian Garage Co Opens 22nd Store at Pacific Mall",
+  "category": "General retail / office",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "The Indian Garage Co Opens 22nd Store at Pacific Mall in Jaipur - Indian Retailer",
+  "source": "Indian Retailer",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWmh3MEZ6ZDltYkxoSmE3bUVXRGIzbVlEbWVLOUZpN3lpOHJybDUxSkhYNThFbGd3UVhxSWE1a0VhV0ItYkxDT2xwa1MzMk85LXRZSmMzS0pPZmp5VWlYYlI5aVdvVnEwcjRRd0FmcmN3ek9BTXlBcThkaXMzeV9MRk12X3BFZzktaG51c0dBWDgtUFk?oc=5",
+  "date": "Mon, 02 Nov 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=The%20Indian%20Garage%20Co%20Opens%2022nd%20Store%20at%20Pacific%20Mall%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
   "name": "Video",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -577,18 +607,18 @@
   "stage": "Detected"
  },
  {
-  "name": "Miniso India Opens New Store",
+  "name": "Gold Rate Today December 6",
   "category": "General retail / office",
   "city": "Lucknow",
   "person": "",
   "budget": "",
   "space": "",
   "locality": "Lucknow",
-  "signal": "Miniso India Opens New Store in Pacific Mall, Jaipur - Indian Retailer",
-  "source": "Indian Retailer",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbUthWlJkdm1oTTVQOGE4dnQtVUtXYkhzSkxvWmY3QzQ3OGRBRGdpbXdYVkxOYUQ4OGVOVjBEejRqX0oxelBQT2xQZTRYMWp0QkxSZWJVemw4YWR6MWl1SmlhcUlCWkdqQk1WS1YtQkptSnNKdmowOXpxQlhXT1M3bmlMMm9VUS1wbzFIQ0JKc1lDUlhFTU9CREVmb3J0TFhJSGFQcDR2Qk0?oc=5",
-  "date": "Tue, 10 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Miniso%20India%20Opens%20New%20Store%20expansion%20real%20estate",
+  "signal": "Gold Rate Today December 6: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Ot",
+  "source": "BusinessLine",
+  "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNWWpKN05hZllxdml1eUJiLVdCOHR2VGtfOVN3dkdWd1VXaThHcVlFRG82Z3Y5TG5PLWdwUkw4S2k1Y3N6eUFnc2FPRWtLWGV2OTVYUnJwT1lZT1FwdlNKVWw1NmRZUWVfUVFjV2ZIbjZGQ0VlMmtRWGRJZ2RpQXZ6Q09RWVllY1N4UDRkeWFCRUV2bXlRYzU2eUhCV0pNTU56LUNUYUV3QzNrY1k2b3draVY5OXZIeDFhWFhyVkVZSkV2bUFCM0JsLUtnTUdQQU5wTDBRcm1lbHV3TVJBdFRUd0N1Y1MtTzFtMG9wSjJlaGRHRnhuZ0FZNjAtQi04QWs2VUY3NTF5SHdFaWdHdk5lTE9ZQzMtQUk5eHc2MEJfWWlOUdIBqAJBVV95cUxNNHhsQWtUZVhxTGFKVTVXMHIxWklRVzIwbGN5UkFfZmZQMEw0WEtEYmRXcGp1b09OakdHRHA0VmtsVjhsaGVCLUxLYzEwQWQ4UFNXbGJKRHNrZ2pHdTFjOERNUHF1SmZQbW5OWXpaXzZNeWcyU25RWjFsUnRKWVdlTTJVUTQtc0xwN2ZJWGNPUUZlQUhBcFZQQlhKd0wwRkNnZmo0WG9fSEZtWEJ1anRldEpsdWRxOF9aZEcwajVBWGVEdDBXUTZRc2V4ckRuV2lYbV85WlptVy01aDhyUFBUYUozMnlsaEJaaGJjRnJ6NFpBM01fWVczal9VLVhRUm1mZXZBYWQxQkptTmtNbEtKS0xUbEl0SWFrNVpNOWI2MmU3N3NieUYxaA?oc=5",
+  "date": "Sun, 06 Dec 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Gold%20Rate%20Today%20December%206%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -607,36 +637,6 @@
   "stage": "Detected"
  },
  {
-  "name": "AAPE BY A BATHING APE Enters India With First Store",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "AAPE BY A BATHING APE Enters India With First Store in Delhi - Indian Retailer",
-  "source": "Indian Retailer",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZFdjRzlySnlZN19EMjBjeEg0endxbm9odkZaNlZCbmJoWWo5eW1nQ1pzWnRmcHNna1ZjeHpJSmkxSmJFTXJUNFJabXNJM0ZvMk5Za2tOallZMENSOTc0N2VndGdTdFlOdEQzOFFDWnctUTAwTHVJLWFRYUxpS2tWYVAwV0N3bnpULUZn?oc=5",
-  "date": "Fri, 23 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=AAPE%20BY%20A%20BATHING%20APE%20Enters%20India%20With%20First%20Store%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
-  "name": "The Body Shop Opens New Store at Pacific Mall Jaipur",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "The Body Shop Opens New Store at Pacific Mall Jaipur - Indian Retailer",
-  "source": "Indian Retailer",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYTZYSnZLVFQ4SzFvVXlwbG81TEU5b0JEZmEyRlh4Y3FuMzd2VzZIdThuMWQ3T1R2WkZpOFdLdDEtUXpxV09WVjlkUGd1MDZQQjZ4aVNoN0NKUVQ5YkU0ZW9VcEpaQ29VaE9iNExveFUzSnR2YlNNZ2gxUmpvTHp1UzNmUWoyY1YxT1RFNENlSnZGbGpiZGZlTGdsNmktbzV1Nk1INw?oc=5",
-  "date": "Mon, 26 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=The%20Body%20Shop%20Opens%20New%20Store%20at%20Pacific%20Mall%20Jaipur%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
   "name": "HomesToLife Opens 50th Store",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -649,21 +649,6 @@
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVdtbVplZFpwbHdQaGZLSzQ3T2lUYkN1cXIzUEdZYXZoT0JiSTQzWHBPTUVmUFdFa19oako0eEhwMEc4YlowbU92YWFxMTd4VjNPdHQ0bDhSc3owWXFuN2h5S0w3cVZYVmxWT0gwbnpfMDNDZUpIdWtUd2psTXNXMmp5Ymg4VG5KSzBjSEoyTllIQzVjWUVGazh1YjUxUEk5Y2NSRVJUazVETVd6M054R2JYdkEtTjUta1p4Mmt0TVdwelJ0MFFnZGhjdXpTdWNLQV9uVjJqeldRZ1NhY21TQXJn0gHnAUFVX3lxTFBNX1RQQzhHUE9EWmtMaHV0VlRON1E5WkJvOGw3eDRLaXE0bUlUaGNUYlNlbHhyS1lIMTBYRi1qN1NSYVlRMXFWYlZFdVlydWlydXkxbVpIVTU5SDhtaVlTRmtpV0tJaE1Bb0hPeGRON0VERG0xMFptWlJiVkY3dGMwWVZNb29UeE0xSWx6cHQtbnVlTTVORmJLMUhacDJoOTdhS1VMMkUzNVJoU1N2eHgzSFNqNkZRMTh3NDVKOFFDVHZ5cjBQSUstM0JOZVp6cGh5aUdqby1IS1lfbi16WDVIejFkU3g0VQ?oc=5",
   "date": "Mon, 30 Nov 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=HomesToLife%20Opens%2050th%20Store%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
-  "name": "Allen Solly Opens New Store at Raipur",
-  "category": "Education",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Allen Solly Opens New Store at Raipur - Indian Retailer",
-  "source": "Indian Retailer",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbVlRaUVuSmpnWVFBZm5pM3dEdTZtVl95VENwQW03cHR3cWs3SU85Qk5CUjBwa3ZVeVZSal9oTkV0NlNlR0hCYlo1UUFhQ28zejF2TzdocWUwQVhNU0NBeWhKMlJ4RW0xZTl5UGRyMTBSSV9BNjR5LXdzUUNuSjBhWWRTVUtNWTROSHFSYThrSHhZQnhYdWc?oc=5",
-  "date": "Fri, 23 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Allen%20Solly%20Opens%20New%20Store%20at%20Raipur%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -682,6 +667,66 @@
   "stage": "Detected"
  },
  {
+  "name": "Miniso India Opens New Store",
+  "category": "General retail / office",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "Miniso India Opens New Store in Pacific Mall, Jaipur - Indian Retailer",
+  "source": "Indian Retailer",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbUthWlJkdm1oTTVQOGE4dnQtVUtXYkhzSkxvWmY3QzQ3OGRBRGdpbXdYVkxOYUQ4OGVOVjBEejRqX0oxelBQT2xQZTRYMWp0QkxSZWJVemw4YWR6MWl1SmlhcUlCWkdqQk1WS1YtQkptSnNKdmowOXpxQlhXT1M3bmlMMm9VUS1wbzFIQ0JKc1lDUlhFTU9CREVmb3J0TFhJSGFQcDR2Qk0?oc=5",
+  "date": "Tue, 10 Nov 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Miniso%20India%20Opens%20New%20Store%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "Allen Solly Opens New Store at Raipur",
+  "category": "Education",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "Allen Solly Opens New Store at Raipur - Indian Retailer",
+  "source": "Indian Retailer",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbVlRaUVuSmpnWVFBZm5pM3dEdTZtVl95VENwQW03cHR3cWs3SU85Qk5CUjBwa3ZVeVZSal9oTkV0NlNlR0hCYlo1UUFhQ28zejF2TzdocWUwQVhNU0NBeWhKMlJ4RW0xZTl5UGRyMTBSSV9BNjR5LXdzUUNuSjBhWWRTVUtNWTROSHFSYThrSHhZQnhYdWc?oc=5",
+  "date": "Fri, 23 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Allen%20Solly%20Opens%20New%20Store%20at%20Raipur%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "The Body Shop Opens New Store at Pacific Mall Jaipur",
+  "category": "General retail / office",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "The Body Shop Opens New Store at Pacific Mall Jaipur - Indian Retailer",
+  "source": "Indian Retailer",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYTZYSnZLVFQ4SzFvVXlwbG81TEU5b0JEZmEyRlh4Y3FuMzd2VzZIdThuMWQ3T1R2WkZpOFdLdDEtUXpxV09WVjlkUGd1MDZQQjZ4aVNoN0NKUVQ5YkU0ZW9VcEpaQ29VaE9iNExveFUzSnR2YlNNZ2gxUmpvTHp1UzNmUWoyY1YxT1RFNENlSnZGbGpiZGZlTGdsNmktbzV1Nk1INw?oc=5",
+  "date": "Mon, 26 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=The%20Body%20Shop%20Opens%20New%20Store%20at%20Pacific%20Mall%20Jaipur%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "IMA Lucknow demands single drug price policy",
+  "category": "General retail / office",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "IMA Lucknow demands single drug price policy - The Times of India",
+  "source": "The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOak9IZnZqd0Z4NnFKQUNXcmN0ZnY2REFSaWVLMkM0S1lNM3ZkWmlXNzNGXzlhQV8zZl9wSnpJUXJSM1JUOWNJM0RZdUdvUkJ4WjFCREJicm9acUFOcV9UcjhvQmV2X2JOTVNYSy1uRDJlVEdnSlNUTzdidnRJeG14RURrUFpVQl92VzYyVkYzWm5XeXI4WW5rMTJmZG8zcXlzTjhOMW1BU0Nnc3pJWWNPcXpNMGlSLVRSVGpn0gHAAUFVX3lxTE9ldTdReDJNaG5nbDh6dE0xQmp1bEZ6b2s1LWEzTm9Sa29YcnJoN3I3WU1yRmZRTDZ4aWNSZFNqUXQ0TXh2bUY1Tk1TaGo1alVXQ2pfWE9IVENkbEQxWmdWNnZTa2NaUVp2dm5oQmVCUENZdmlzUUdYM3hnNktXdC1pZzZvajlxQTdkd3M0V0J0S1hOejZKQW9XSDVIOGNfUVpNZ3htTm5OZm5tRk9vUkZJVFpsWnRKMjNNemVLbzVMSA?oc=5",
+  "date": "Sun, 11 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=IMA%20Lucknow%20demands%20single%20drug%20price%20policy%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
   "name": "Jack & Jones Opens New Store",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -694,36 +739,6 @@
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTHdxbEFVR2oxN3MwUkh4QjhIUnFPd3h5ZmF0dk1RREMwR1h3S2VaOHk2YWZMbksya1ZOcmh2VVVMeUh0ckFzRHJqWGpsalZPUS1oUHBua3RoOUNHeXVmVFZIVkEzOG1yc3hkS1ZtNjFsMURCS0FZSkZtRjhLSGQ5TG14ZGZiclR0bXIzenVJR3pId2c?oc=5",
   "date": "Tue, 27 Oct 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Jack%20%26%20Jones%20Opens%20New%20Store%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
-  "name": "Pantaloons Opens New Large-Format Retail Store",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Pantaloons Opens New Large-Format Retail Store in Gujarat - Indian Retailer",
-  "source": "Indian Retailer",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWY0Y1BiR0NYMGt0NlprV2k0Q1A3S0ZyU1p4Y3Q2TW9EVXg1dXE0NENsMXA2Mm1iTE45c0xpc2RuZGU4aV8ya2dDVDZnV0NpcXh0aXNQMjBqRFdlc0YwSEpqMEg4Zm1DSTZHcGJLMXpQM0M1dnZFRV9SRjRuOWxobnBhSThxRkk3TFFWb0o3V0ozX3E3LUs3Q3FDQzczXy02MDNaaXhPLWpLeUo3ekMwVQ?oc=5",
-  "date": "Fri, 09 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Pantaloons%20Opens%20New%20Large-Format%20Retail%20Store%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
-  "name": "Beco Bets on Quick Commerce, Targets 25,000+ General Trade S",
-  "category": "Quick-commerce",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Beco Bets on Quick Commerce, Targets 25,000+ General Trade Stores in 2–3 Years - Indian Retailer",
-  "source": "Indian Retailer",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmxTTXdhcUhTOW1mMk1rc080V1NQOVpReWlDWUlCWlNwUm1GMVU2dXhoclJKR053UF9UYmV1XzJudGV6UUVjSXh4Q2VyVjVMMEp5Uzc1YlQ4Y2tWVnlxRFpFbzY1R1VMSHlNSmxjMi1USUwtLXFrZ0p4QzFMMnhWQmk0dDdHMktEY1NoU3gxc1FqN3lVcFdzQ3RwQ2FZWEhMYVRkcHNTQ1NjbTFQZU1qSkFsOWplTmtXcG5qbkc1cWpKc1AtZ0NOMA?oc=5",
-  "date": "Thu, 12 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Beco%20Bets%20on%20Quick%20Commerce%2C%20Targets%2025%2C000%2B%20General%20Trade%20S%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -787,18 +802,33 @@
   "stage": "Detected"
  },
  {
-  "name": "Gold Rate Today October 9",
+  "name": "Beco Bets on Quick Commerce, Targets 25,000+ General Trade S",
+  "category": "Quick-commerce",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "Beco Bets on Quick Commerce, Targets 25,000+ General Trade Stores in 2–3 Years - Indian Retailer",
+  "source": "Indian Retailer",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmxTTXdhcUhTOW1mMk1rc080V1NQOVpReWlDWUlCWlNwUm1GMVU2dXhoclJKR053UF9UYmV1XzJudGV6UUVjSXh4Q2VyVjVMMEp5Uzc1YlQ4Y2tWVnlxRFpFbzY1R1VMSHlNSmxjMi1USUwtLXFrZ0p4QzFMMnhWQmk0dDdHMktEY1NoU3gxc1FqN3lVcFdzQ3RwQ2FZWEhMYVRkcHNTQ1NjbTFQZU1qSkFsOWplTmtXcG5qbkc1cWpKc1AtZ0NOMA?oc=5",
+  "date": "Thu, 12 Nov 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Beco%20Bets%20on%20Quick%20Commerce%2C%20Targets%2025%2C000%2B%20General%20Trade%20S%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "Duroflex Targets Wider National Reach with 120 New Stores by",
   "category": "General retail / office",
   "city": "Lucknow",
   "person": "",
   "budget": "",
   "space": "",
   "locality": "Lucknow",
-  "signal": "Gold Rate Today October 9: Check latest Gold prices in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur, Lucknow, Chandigarh & Oth",
-  "source": "BusinessLine",
-  "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOVzQ1SmRVY3dFcXo2TDVYejNrUlBraHQ5SDl1Z1pXdHF0SV9ubkdxRzJjN0s5ZTB2SEg0MnBLem92Qng5bGpwWnVPSHpobmJUYlBFaHBBaWNSSVFPRThrX3lZQmNaVzJTMmxnc2d3cV8tbDctSS1sbmxlSGR6VGVacmppeDk3ZDd3dHl6NUlUSU9qcXBfRHdoLW80WFIwSHBnWVh2enIxSldhVmhjWlNFRXBtOUQ1OVRBSDA0REVUYm43YkpvQ2RHS2hnX1JRT2dvQnc3dDJiMnpCekp4dUljbXA5S1NzVFVaMktmVTVXLWxEeGpEV2JoX2RYZUpvVGM5aWZuOHZKdFVra3JlVk5xTEsydW9fcnJyUTc2dlNYTDfSAacCQVVfeXFMTnM2QllLbFM1WWtYazNfTldyVDRkVXBXcUVSWnpYSXhna0N4a25DLW1YRzVQRjRwNXNCelM4M2JXVUJHZ191d05nZlU3RmR3MXRtd1FGWndnYi16bkttcGEyNTBId2J0Q1JENXNQZUlNclA3NE9XWmd0WjBWR21ESnc5OTRvWWpnXzBLMy11bDZJY0hpaXZCYlZETFZwRHdTQlJXMS1yXzBTTi12YzRiMWFua2ZuSU9GdlFPWGM5dXFsMzd6cVpGSUxLQm9tWGVwRTlMdnNZdUdwT2dlcHpBN19CYU4zQXJUWkhwNWRQUUxhWXUzVkR4WmJuN1BadDk2bnQtT09OQ3ZJX2U0Q1BqQXhKcm5sOHJRajJUbllscUloYzVJWkx2WQ?oc=5",
-  "date": "Fri, 09 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Gold%20Rate%20Today%20October%209%20expansion%20real%20estate",
+  "signal": "Duroflex Targets Wider National Reach with 120 New Stores by FY2029 - Indian Retailer",
+  "source": "Indian Retailer",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnpCOE9IY09qUDJURW9NRnJabWhZNzNpLXdjRHpCcHMydnI4ZE03cXFzWG5kSDRWSmxXWDZadnVwdU9TSENPQjdHZzI0ZDlpR3NGOVRiNGhNemhQbUc2b0NRTHdwdU5Mbm0xa0R2bWhIU2s0MUJ3b2cwOUV3NWp4WlJvQUFnNzJ4U1ZodWM1VFVfSU9ESTFXSm5FZXRQR1ZYS0tJZjl5djBIYUUwMGRNSlVTb3JVeXNZMUQwRzRNcw?oc=5",
+  "date": "Tue, 08 Dec 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Duroflex%20Targets%20Wider%20National%20Reach%20with%20120%20New%20Stores%20by%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -817,21 +847,6 @@
   "stage": "Detected"
  },
  {
-  "name": "Speed limits reduced on Agra-Lucknow Expressway amid fog",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Speed limits reduced on Agra-Lucknow Expressway amid fog - The Times of India",
-  "source": "The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNlNqM2lkVFB5TGlEZFRhX202NGd1bTlhWDhsdEktR2RLRGM0akw1TEFyaWkyWWs0QjFfbTVjWHpQNW8yVVNhYUJFVnNvbi00X2h3WEtodWxtWmhEUDhNcFU3Qk5MLVZYc0w5bXhWM0l6dWxwOVJYa2Foa3FmaVgzSnpPWGdhRVVubmt4RG5UU0Z2dm5YbV9maVViYnhKTUhXb2ROLUdyVFc3Uml0SVFUTXJjOWlkZi1uUUhucXJ4Yko2Zkthc2Fr0gHMAUFVX3lxTE9XX1pQZjFBQ3V5TTlWWUVQdGRXRnJjQ0JoLUk5VTVkU0JObHBWTWZxOEJLOExrcUdlaWlwUjVkUVYxOTg0V2h0V0V6Z0Uzc3VuN0dQZmdGN28tdXZ3V2Fvemt5bFBrRXJSdGRvMS00aXFfaVdRdVJWMmtoS0txV3h4RjR3cTNUSVY5ZUtuRUdvb3paSUNuN1h3d2g5Yk9CQXRfU0NXODR5aXZNTmVNZU51NVI4WXFLNjZCMHRaQkRyMWNnX0RZVk5WV3FFMg?oc=5",
-  "date": "Sat, 21 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Speed%20limits%20reduced%20on%20Agra-Lucknow%20Expressway%20amid%20fog%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
   "name": "Emirates Opens New Travel Store",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -847,18 +862,18 @@
   "stage": "Detected"
  },
  {
-  "name": "Baazar Style Retail Opens New Store",
-  "category": "General retail / office",
+  "name": "Bata Opens New Footwear Store",
+  "category": "Fashion / Footwear",
   "city": "Lucknow",
   "person": "",
   "budget": "",
   "space": "",
   "locality": "Lucknow",
-  "signal": "Baazar Style Retail Opens New Store in Raniganj - Indian Retailer",
+  "signal": "Bata Opens New Footwear Store in Halehalli - Indian Retailer",
   "source": "Indian Retailer",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORFZvcnY3X2UwemRVVlh0VmZ2bE9nRlRld0Z2LV9XOFFmeFVRMHZ5M1BObDVrWlVfUl9OMnVnSTdWaW5NeWRUYnptQlVCd1NBZGlCMFlzbXMxa1pqb0YtSkJ1cGtzNEVabklOdVAwSU5JUUY4RmUyM0I0OWxxcmdBdWtST09JRTAwTHZ1MDRQb0NMR1RHYnhVT0QxVHNnUUx0U2tn?oc=5",
-  "date": "Mon, 12 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Baazar%20Style%20Retail%20Opens%20New%20Store%20expansion%20real%20estate",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWlhY1Y5emFKZThwWkZLRVRRclduQ1JIbmcwbU9iY0xzV012YzEwcDlYQWloNVY1VHFPcG1nYUxLektUQlZrOHctZzZRMFBTdmEtdlFDVlpNRFdLS3N1RUFNOGdMUDRRSHREdG5oZmlBeDBlMVZhZHl6ekxTanZ6M1IwaHNwYThnU24zMy1GX2xmc01xQkM0dDU3c28?oc=5",
+  "date": "Fri, 16 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Bata%20Opens%20New%20Footwear%20Store%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -877,18 +892,18 @@
   "stage": "Detected"
  },
  {
-  "name": "Woman teacher held after ‘eloping’ with school manager’s min",
-  "category": "Education",
+  "name": "Baazar Style Retail Opens New Store",
+  "category": "General retail / office",
   "city": "Lucknow",
   "person": "",
   "budget": "",
   "space": "",
   "locality": "Lucknow",
-  "signal": "Woman teacher held after ‘eloping’ with school manager’s minor son - The Times of India",
-  "source": "The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV3ltTkNOU2tjZUZYa0dLelB5R0dWRXRldlViVUEzdWExRW51R3BpeGhjSkozc19adXlnM0RXMFpveVJ3azlSTkp4WVhFOTBuN3F0cnhCQ2xxeF8yUWdTRlZjanF0ZHhtSVlRMGdFZWJzNllUYkZkeFBQTTk3SnNldjBDcnBFUGEwQTMyS0k3MndFbVJNMFN4RWNWTDEzZU5ZWkJzak14aXBtX1hQbmZUUWZ0NmREWVkxbjMwVGt0Sy1Cbk5VNGRRTXhaemljdHBTOGt3ctIB2gFBVV95cUxOdkFnTGYzc28yME9QaWZKSnh6LTJoX0s3NVUtLW9HYzV6WXZkZjlpSl9WdGtld2JNb1hIRVMwTTBjbDAyeFV5VlVrMUZfZ2V0RXo5M3BEQ2d0al85YVVOMldDTmR2dHhYWGRaSVZqYjNKVEx3NHRLYlJrZW8wNURqOW9xRUdpeTBIZjlfZG05WGlja28zRHFsS1ZkNEJ4N0stSlhiM0FtRnc0VlVGRi1yaFFLMUIzQTRHUE02OWdqX19VQ0dZeVlvamxObUxqVkFCSTFDOHZCWmxDZw?oc=5",
-  "date": "Wed, 25 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Woman%20teacher%20held%20after%20%E2%80%98eloping%E2%80%99%20with%20school%20manager%E2%80%99s%20min%20expansion%20real%20estate",
+  "signal": "Baazar Style Retail Opens New Store in Raniganj - Indian Retailer",
+  "source": "Indian Retailer",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORFZvcnY3X2UwemRVVlh0VmZ2bE9nRlRld0Z2LV9XOFFmeFVRMHZ5M1BObDVrWlVfUl9OMnVnSTdWaW5NeWRUYnptQlVCd1NBZGlCMFlzbXMxa1pqb0YtSkJ1cGtzNEVabklOdVAwSU5JUUY4RmUyM0I0OWxxcmdBdWtST09JRTAwTHZ1MDRQb0NMR1RHYnhVT0QxVHNnUUx0U2tn?oc=5",
+  "date": "Mon, 12 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Baazar%20Style%20Retail%20Opens%20New%20Store%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -967,21 +982,6 @@
   "stage": "Detected"
  },
  {
-  "name": "Aisshpra Gems & Jewels marks major",
-  "category": "Jewellery",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Aisshpra Gems & Jewels marks major expansion with 4 new showrooms in a day - Zee Business",
-  "source": "Zee Business",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ294YWg5dUsxQmx4OXN6Z0hmamxEajBoRHgzWW9kc0xhQjhGZHVsbWM3dFh6bVBwVG5Oc1VtWF80YXVtQ19LYUFkWERjemFEWklUbE5hLWgzdzdkYkdpRHJiaVdYYWxlbWdMb3lIbUJoTVc3enFVclllTEhyTDYwTFVFcmRSRkFtSXZCTVRSZ3B2TV9LXzFWMUpNY0NXdWNHSElDU2c2djRmdG9XbU96R2tabXd3eGxH?oc=5",
-  "date": "Fri, 30 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aisshpra%20Gems%20%26%20Jewels%20marks%20major%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
   "name": "Apple to expand India retail network with new store",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -994,6 +994,21 @@
   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZkFmT2ZsXzdueWpLT3A1RThYdFhWQldlVTlZaUZmcm5DZWVCTGg3TTl6WjEyUU5UUzhTNnN4UklWMGNwdzZ5RUFSZV9JV1RYRjZ4T3BTazZxVndDYUV3SWYwOVcyMWtqZlFlMGhrRHpCRVd6WjEyTVM4ZDF1QmczNGlUeDhwX2lFZjJydXAtV1FabGdkNDE4Mll4YkRSOFVDSVpOeFhjU2ZIaEFKVmQxb3BGSnVXOXZIdjBrZEdSV1EzSlnSAcgBQVVfeXFMTlBrY0N6Rk40Z0ZxNmxEYk90UnZSbU0zM1lMeU5mQlFqdUIxeGRSZHFfMG0wTjJPd3dZVmEtMEF2T3lBNVotZkU3ZmsxUWxqclNEMFdXSEtvMXVaSjU1OFAtc2NOUXAtbEtDT3dlRWI1cjAxLWVuM0lXSHRNMHZYc1hhQ0RDTG1hbVBMcldxa2pXaEUtVnhHdUZXSDkyZXcwLTBKdjNGclh3d3gwakhhQzlYSk0xRmwyX05mMk9UUTRickQwLU5YZlY?oc=5",
   "date": "Thu, 26 Nov 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Apple%20to%20expand%20India%20retail%20network%20with%20new%20store%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "Aisshpra Gems & Jewels marks major",
+  "category": "Jewellery",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "Aisshpra Gems & Jewels marks major expansion with 4 new showrooms in a day - Zee Business",
+  "source": "Zee Business",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ294YWg5dUsxQmx4OXN6Z0hmamxEajBoRHgzWW9kc0xhQjhGZHVsbWM3dFh6bVBwVG5Oc1VtWF80YXVtQ19LYUFkWERjemFEWklUbE5hLWgzdzdkYkdpRHJiaVdYYWxlbWdMb3lIbUJoTVc3enFVclllTEhyTDYwTFVFcmRSRkFtSXZCTVRSZ3B2TV9LXzFWMUpNY0NXdWNHSElDU2c2djRmdG9XbU96R2tabXd3eGxH?oc=5",
+  "date": "Fri, 30 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aisshpra%20Gems%20%26%20Jewels%20marks%20major%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -1012,21 +1027,6 @@
   "stage": "Detected"
  },
  {
-  "name": "PNG Jewellers Opens 81st store In Ayodhya, Expands Uttar Pra",
-  "category": "Jewellery",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "PNG Jewellers Opens 81st store In Ayodhya, Expands Uttar Pradesh Presence - Free Press Journal",
-  "source": "Free Press Journal",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1FuNHlyTjNxenRsWC04ZkRNS19WZDhLQ3lZakNJdjR0UmZabzdRLTUzNHFwMmhhTGZDaFVaUklzWEdYdjYwVmV0bnp2SDVmVGtsWDY3cEhOc1lzWk5GQlVraDZsS0VfcU1qWklRbVROUXdidEV5eVhVYUREWXlrSVdvb2wtOUxpOWcxdTBSMUJKTFRZVl9BZktJSURfWk5MamltLXdUZUJMY3NqRnNHdmxwb9IBuAFBVV95cUxOdHktOGpQc016VHY1N0tudzFJLWlMckhpWVpCcjl3R2lZUTlPbWxvWk4zdkJHUTdUN0U3a0wtN0NiUnF3aUIzbjFfZE9TdktTMXYySGpzcm9rOFFNaDdUWDN5RDZucDVkWnVIWnpGRnYtWURCQzQ2RUxLTURwdTRBMUFNZTZmclhyNnJMeVpJMkFhWDZ5NFJkSlVYY0VFdlpxaTNOZnhiU3dxZGJ1bkU0cm9aaFp5dkhw?oc=5",
-  "date": "Mon, 12 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=PNG%20Jewellers%20Opens%2081st%20store%20In%20Ayodhya%2C%20Expands%20Uttar%20Pra%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
   "name": "LuLu Hypermarket",
   "category": "Grocery / Retail",
   "city": "Lucknow",
@@ -1042,6 +1042,21 @@
   "stage": "Detected"
  },
  {
+  "name": "PNG Jewellers Opens 81st store In Ayodhya, Expands Uttar Pra",
+  "category": "Jewellery",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "PNG Jewellers Opens 81st store In Ayodhya, Expands Uttar Pradesh Presence - Free Press Journal",
+  "source": "Free Press Journal",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1FuNHlyTjNxenRsWC04ZkRNS19WZDhLQ3lZakNJdjR0UmZabzdRLTUzNHFwMmhhTGZDaFVaUklzWEdYdjYwVmV0bnp2SDVmVGtsWDY3cEhOc1lzWk5GQlVraDZsS0VfcU1qWklRbVROUXdidEV5eVhVYUREWXlrSVdvb2wtOUxpOWcxdTBSMUJKTFRZVl9BZktJSURfWk5MamltLXdUZUJMY3NqRnNHdmxwb9IBuAFBVV95cUxOdHktOGpQc016VHY1N0tudzFJLWlMckhpWVpCcjl3R2lZUTlPbWxvWk4zdkJHUTdUN0U3a0wtN0NiUnF3aUIzbjFfZE9TdktTMXYySGpzcm9rOFFNaDdUWDN5RDZucDVkWnVIWnpGRnYtWURCQzQ2RUxLTURwdTRBMUFNZTZmclhyNnJMeVpJMkFhWDZ5NFJkSlVYY0VFdlpxaTNOZnhiU3dxZGJ1bkU0cm9aaFp5dkhw?oc=5",
+  "date": "Mon, 12 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=PNG%20Jewellers%20Opens%2081st%20store%20In%20Ayodhya%2C%20Expands%20Uttar%20Pra%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
   "name": "From Founder’s Desk",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -1054,6 +1069,36 @@
   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLVVjQUY4QkpDMVNROXVEZnNsZmx1ZERLZHo4NU5UaDM1eVVRd2o5Zm45bEh1TzFIS0MyM09fTS1IcFVqSmZWTUczMzBxbnlrNDE3TUpBRG5uQ3NhYjhQSDJlLW5mMWJyWXZkY2NpNTcybVF1NzRKd1pjWUdDaGhJaWtCOFRWNV9oSDVsR05ldGg4NW1GdktxYnc3T0FCUjRCWHdhT0RJd2NCeHBrSGfSAbsBQVVfeXFMUFNqS2ItbXgwUUVpcDVPRWM3MXFnSk1ISHVGWDNDakFMcF96SW1KVmV1M1JXTm9OaVVTNDJ2bDUxd0U0RTk1Q3VzbEZPdTAxU2pBMzlpTUNFOFVxeHRMQThWaG12aE80TVV5WktHak5QNk11cVY1YmlPdV9rX2RHNW9taTd5T2dhdVNsT3pGb0hKRl9Sa0lwZF9RZzFPZHVxMkZXOHJLX0p5a2Z0dVVnbU9OTE1IcGNVbFRNVQ?oc=5",
   "date": "Mon, 19 Oct 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=From%20Founder%E2%80%99s%20Desk%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "In 2024, Brad Paisley and Kimberly Williams-Paisley backed",
+  "category": "Grocery / Retail",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "In 2024, Brad Paisley and Kimberly Williams-Paisley backed plans for a second free Nashville grocery store; the new location opene",
+  "source": "Hindustan Times",
+  "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQOGhIZUxZbHowWlFKRXFYT0F2MEhWZ1NjU05iMmM5eUdlR3B0b3d2WnRZSHBVYTJzRHMwbl9rWDg0X3NyTzhRNENBa1NHa3lGQnUzSGVSWWFhdzZseUM5cmVZTkRyX2o0all3Y3ZaUk5qZ0RxajZjdEI0NHY2b29mOEtSdEJ4Skg1UFdfUW1hOGdnYkhPalgzYzl4SXFaTkdWbGM4cnpDbjA4MzAxV2Rxak1WX1FpbTN5R1g1bTRFTExYMDk3LXJtT2NGdkMzaFNyRXkzbmNMVHZ3RlVVUlROMks0UGd5WUhkOVIwSXlDMkotRjJ0aDViMDM1QlRYSi1PZzY0WExIVDFkdktIcnFKbmpXMzZBV1o5RFlxYU9JRnY2SHhxT0E5ZEJPelVhYkNxbnpZ0gG4AkFVX3lxTE4zVV9xMTZ3NHJ1MVVrUV84ak9mTWVsXzdBWTBIMHJ2SmJfa2dtWUZqMDJnUmpjNE5xQjFPYVprWm1FQlY1OE1mNGMtWDlhQVFDbzJXSmhFeW9BSE8tbFpRSEdsRUlrMHhzSzJpQjRtaHZzbENSd1VfRTRtX0k2UTMyMVZQaGFnQkRUOFQ1SmtxbTVJT3UwdG44SWRDckRXMXE2MEJLdHRNUm9SandMYS0wdkMtV0toSUxHLW1GeEVmNTltbnBIRFFwdmdrc3hLOGI1aVJFaHJPX2psZmQzdjQ1REE3TVJjZ3Z0cnNSNURILUNtV01lRXR4aWo5U3R3RVYxd1owUDNKRUJqMFA2UWVzUUxWS056UkdjY0xnZU1kUDVpdU9Sa2hDZkJyUG9rOEl2eFJkVk5QUA?oc=5",
+  "date": "Sat, 21 Nov 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=In%202024%2C%20Brad%20Paisley%20and%20Kimberly%20Williams-Paisley%20backed%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "P N Gadgil Jewellers outlines Q3 FY 2026-27",
+  "category": "Jewellery",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "P N Gadgil Jewellers outlines Q3 FY 2026-27 expansion with 10 new store openings - Business Upturn",
+  "source": "Business Upturn",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY0pOVlhNWVJNTFFnV2lRbGxUd19mNFNGemJmRHNmWEUzcFJ0Tlh0V0t5Mzd0dmZWb3Zsd2g1U3RBdng3N2dDRkZkdmx5aGxjZlVpOVdfekJ3SVRzZlBQWkRUN0hoRTNTS1BOXzJpZ3dGWTdlc2dCRkgyT2VRcnhQaEsxc3dvWTFlekpPSTFyY1d4aS0yeFhyNnRKZ0J3SVN6UnJzLWtmVk1tOGN5NnVmNHVMbDdlSnpI?oc=5",
+  "date": "Tue, 08 Dec 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=P%20N%20Gadgil%20Jewellers%20outlines%20Q3%20FY%202026-27%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -1102,18 +1147,18 @@
   "stage": "Detected"
  },
  {
-  "name": "Delhi Jantar Mantar protest",
+  "name": "UP’s new Vidhan Bhavan likely to come up at Lucknow’s Sahara",
   "category": "General retail / office",
   "city": "Lucknow",
   "person": "",
   "budget": "",
   "space": "",
   "locality": "Lucknow",
-  "signal": "Delhi Jantar Mantar protest: What's open, what's closed on October 10? Metro, trains, liquor stores, CP | India News - Hindustan T",
-  "source": "Hindustan Times",
-  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbUx5QmMxQk1PTEtHWi1QNmdqbmFWOVFUdkpiMjg0cDNHNWNfVktlVEVmM1g3a21NTEZNVXBERHptbmlZdC1XcTluQmpnczZ1ZjRDUnJlT3VuME56Y1k1WjJtaVBNU3FaVzJQcDNVNXlYVkFmb1JIQWhZWWM5ckhleGhwUGhJRE5mYU9zZGpmeHdIVWlHMHh4NmROdG11aUxsclhMaGtFdW16cVIyT2d4OUljTVpUUG5tN0FzRlRtWTNTUld3QlE1d0JlNmRsb1VJN1Y2YUtRcGczakh3ZkZ1RFQ2MUR6YkhILXUtdmFRWHIzdU3SAfgBQVVfeXFMTVB4OGhwQ01PQk1Cdm85bFNvQzQ5MHRUQ1g3cFlJTERTVFptSHVscFotd2NybDNJWm9zdU85RjJSYVRLdFA1VEloRzh1R3ZUYzZWSk9CbHpwVzNJbW5hYVJBQ0ZMREkxOEY5cXA5VGtzSFVIWkpYVTRXQ3FkaUhyMTIxeUNqNVkwbmxYTWlSZnF3MjlQc2JxeTQzSVcwaG5YQU80azQ4cTZyZGtBcV9WcFZuS3pZY0VyQmtkMGZLS0wwR2xNaHgwTTd2WmNhSTdKSmFVU3pVeHJYNFRPemZrS245VVU0WUg1OXhtNXNncVJId1FVTjVwS2o?oc=5",
-  "date": "Fri, 09 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Delhi%20Jantar%20Mantar%20protest%20expansion%20real%20estate",
+  "signal": "UP’s new Vidhan Bhavan likely to come up at Lucknow’s Sahara Shahar as assembly seats set to rise to 605 - News9live",
+  "source": "News9live",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTjBpeTRKeHNiZWV3emdaX2pQU2ppSnVRQ2tuYVRSQjFLTXdFbVpVcEE0a3U1VU4ySTdMTWpqNk43V2F3QjJXNjNBU0dBWi15c1ROVVVnamxnV0ZTZml3bjhMSUJnZHBjdWpxR2I4R1VPSURKNWYxLTg3Q3pEVG4wLW9pcXRzb1Nrd1V0UGhKMFdOMHFEQzA2ZkJQR1NhMEE4RjJFMTNjZnhnc2lWN2szS2RCaGlKekdtaDBfQnEyZGxoUHlIUXdhbFlyUzZxTkRwTTh3OFhnNXpud9IB3wFBVV95cUxPU0ptelV2Ymx6eEdwcDlxckF4N3I3SEQ3U3pfV2VTYWpkY1haSk14VlJYZFloNzRKVHpRYkZaOElyTlRIdEhCNmF2TzVXN2pDTFVpUkpYR2dPSU8xTWx1c3JMczdEZENrci1rVDdoZHFpX085TkxBWVVzSTc3YnpmZ3ctb0JESFRtOUhnb1JtdEhNNXZSMEZTcGtRaG44NEVEd3I2WUdiYVlLeV9jQ0lpMl9PZERpRUJja1RLakw5TTRDZDczejRXZk91X3hSMy14cGZBSVBQT2lFSFBfY2hj?oc=5",
+  "date": "Fri, 04 Dec 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=UP%E2%80%99s%20new%20Vidhan%20Bhavan%20likely%20to%20come%20up%20at%20Lucknow%E2%80%99s%20Sahara%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -1144,6 +1189,21 @@
   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZXBhU0xabVplUEtILVFrWmYycXRwSFExdzFmRzJyUG9VWnBFMjVsR0dyckZRWnpEaHloU212b05RempNVXNPRkpYWWxWZG1CLWlIUW1YY3kzSGNBb3lUWUI5Yk8tS1JpSzRjWTdJcE5wazdrQ0Nva3U0NFF3YnZIeHZ4MWFsOGFOUk9MZw?oc=5",
   "date": "Sat, 17 Oct 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Hero%20Xtreme%20160R%204V%20%282023%20-2026%29%20On%20Road%20Price%20Lucknow%20Dec%202%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "TVS Sport price",
+  "category": "General retail / office",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "TVS Sport price in Lucknow - December 2026 on road price of Sport in Lucknow - BikeWale",
+  "source": "BikeWale",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOV0FUYkpmc3pUaVFsa1BiMDk2QUtUU29tRW1zSHBKamhHLVBrTXRHWjVRTFI2eXR0YWdEMDNob3ZIVWFFSWVrUWFXOHBWNGo2cDJQdW9RRllMa1pKb3g4UTQxbGNfbXctRUE?oc=5",
+  "date": "Mon, 07 Dec 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=TVS%20Sport%20price%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -1237,21 +1297,6 @@
   "stage": "Detected"
  },
  {
-  "name": "Aisshpra Gems & Jewels Expands Network to 20 Stores, Targets",
-  "category": "Jewellery",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Aisshpra Gems & Jewels Expands Network to 20 Stores, Targets 30 by March 2028 - Indian Jeweller",
-  "source": "Indian Jeweller",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWldKWnQ3YklHWGIzeklLaXlhOWx3X202OWJKWjBaQ2pEQy0yZUdaWTdGRXI0ZnE0S2JYZ2tOX3ptbUhNNHpwSnQzUU9SWF84TVN2MzVTeU12X1VlQUo3LW9oWWpJMTZYZDZXNVZscjJrVEM1ZUYzbWRiME9FQlRvZHdXcmdLTlhXUEVFelRVOE5CTTJ1ODQ4VFJBS0xQQ0tDUWM4OVFRdFNrUVczeXJNcnR1UlQyQ21ObGd2eHlzcXBmQnA1ZDJGYm5DVGc?oc=5",
-  "date": "Thu, 29 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aisshpra%20Gems%20%26%20Jewels%20Expands%20Network%20to%2020%20Stores%2C%20Targets%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
   "name": "Honda City 2023-2026 On Road Price Lucknow Dec 2026",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -1264,6 +1309,21 @@
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wXzVOekdFODMzbVQ1VG1EMlFqOVo0ZG1YZkdCOEZ0NENocWgza3hSN3FuT2xXY0xmd0JvbFBQeGtGeV9JeVRzdklUWnVJUnU3Q2FXNGJVaHZhQ0ZOVWNpMGw4eWxuLTRaNWdYLWJHNTEybHpIa2Z4RzNuQ0RUcDA?oc=5",
   "date": "Sat, 14 Nov 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Honda%20City%202023-2026%20On%20Road%20Price%20Lucknow%20Dec%202026%20expansion%20real%20estate",
+  "stage": "Detected"
+ },
+ {
+  "name": "Aisshpra Gems & Jewels Expands Network to 20 Stores, Targets",
+  "category": "Jewellery",
+  "city": "Lucknow",
+  "person": "",
+  "budget": "",
+  "space": "",
+  "locality": "Lucknow",
+  "signal": "Aisshpra Gems & Jewels Expands Network to 20 Stores, Targets 30 by March 2028 - Indian Jeweller",
+  "source": "Indian Jeweller",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWldKWnQ3YklHWGIzeklLaXlhOWx3X202OWJKWjBaQ2pEQy0yZUdaWTdGRXI0ZnE0S2JYZ2tOX3ptbUhNNHpwSnQzUU9SWF84TVN2MzVTeU12X1VlQUo3LW9oWWpJMTZYZDZXNVZscjJrVEM1ZUYzbWRiME9FQlRvZHdXcmdLTlhXUEVFelRVOE5CTTJ1ODQ4VFJBS0xQQ0tDUWM4OVFRdFNrUVczeXJNcnR1UlQyQ21ObGd2eHlzcXBmQnA1ZDJGYm5DVGc?oc=5",
+  "date": "Thu, 29 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Aisshpra%20Gems%20%26%20Jewels%20Expands%20Network%20to%2020%20Stores%2C%20Targets%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -1297,18 +1357,18 @@
   "stage": "Detected"
  },
  {
-  "name": "Zelo Stealth On Road Price Lucknow Dec 2026",
-  "category": "General retail / office",
+  "name": "Toyota Corolla Altis On Road Price Lucknow Nov 2026",
+  "category": "Hospitality",
   "city": "Lucknow",
   "person": "",
   "budget": "",
   "space": "",
   "locality": "Lucknow",
-  "signal": "Zelo Stealth On Road Price Lucknow Dec 2026 - ₹75,294 - ZigWheels.com",
+  "signal": "Toyota Corolla Altis On Road Price Lucknow Nov 2026 - ₹19.33L - ZigWheels.com",
   "source": "ZigWheels.com",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9odERITHY1dm5QcGY5Q0VONXBvdWRNb29fczdzbUtZZHExYTNPTEx1NDFQdnA5eTdodEtQSi11Z0Mwa1c2UTd6UTJtalZNNEJrV3UwcnFET3ZFV3N6RVJwbW12X3IzbjdjdmYtQWNFME9tX2VXWEE?oc=5",
-  "date": "Tue, 01 Dec 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Zelo%20Stealth%20On%20Road%20Price%20Lucknow%20Dec%202026%20expansion%20real%20estate",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qRHBFUkRLOU5Ya3cxWHplZDdpOGZrUEJpajFWbzd3ckpKbkpfUngzazJDUnlMSGhScU9Sd0lXZGk1OWNWd3JBdnRRaEN5MW9xOUU3cExESzdTNkRKaGpMUmR2YklCMTNmT3VSc0JDenZUNE9nWlg2WEt0bnduOEU?oc=5",
+  "date": "Sun, 11 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Toyota%20Corolla%20Altis%20On%20Road%20Price%20Lucknow%20Nov%202026%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -1327,18 +1387,18 @@
   "stage": "Detected"
  },
  {
-  "name": "Toyota Corolla Altis On Road Price Lucknow Nov 2026",
+  "name": "Toyota Innova Crysta 2020-2022 On Road Price Lucknow Dec 202",
   "category": "Hospitality",
   "city": "Lucknow",
   "person": "",
   "budget": "",
   "space": "",
   "locality": "Lucknow",
-  "signal": "Toyota Corolla Altis On Road Price Lucknow Nov 2026 - ₹19.33L - ZigWheels.com",
+  "signal": "Toyota Innova Crysta 2020-2022 On Road Price Lucknow Dec 2026 - ₹21.23L - ZigWheels.com",
   "source": "ZigWheels.com",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qRHBFUkRLOU5Ya3cxWHplZDdpOGZrUEJpajFWbzd3ckpKbkpfUngzazJDUnlMSGhScU9Sd0lXZGk1OWNWd3JBdnRRaEN5MW9xOUU3cExESzdTNkRKaGpMUmR2YklCMTNmT3VSc0JDenZUNE9nWlg2WEt0bnduOEU?oc=5",
-  "date": "Sun, 11 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Toyota%20Corolla%20Altis%20On%20Road%20Price%20Lucknow%20Nov%202026%20expansion%20real%20estate",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHoxLWxfeFRtZmNIYVdDdzVSZktVSFpmTDNQdmdTX2s5YmxUSE1OTFVnWDhELVY5TlVqNEFHeTlvZ3o3YUV5RGNTM1N0cTNERXZBcy1pMnpNVzhpTEhDMTc5dWZ2NGg0VlhUNE41VzJuNWhZV09lTFhVdTVDOVF0akFlZ05lRWlrblNaRg?oc=5",
+  "date": "Tue, 13 Oct 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Toyota%20Innova%20Crysta%202020-2022%20On%20Road%20Price%20Lucknow%20Dec%20202%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -1357,18 +1417,18 @@
   "stage": "Detected"
  },
  {
-  "name": "Toyota Innova Crysta 2020-2022 On Road Price Lucknow Dec 202",
-  "category": "Hospitality",
+  "name": "Kia Seltos 2019-2023 On Road Price Lucknow Dec 2026",
+  "category": "General retail / office",
   "city": "Lucknow",
   "person": "",
   "budget": "",
   "space": "",
   "locality": "Lucknow",
-  "signal": "Toyota Innova Crysta 2020-2022 On Road Price Lucknow Dec 2026 - ₹21.23L - ZigWheels.com",
+  "signal": "Kia Seltos 2019-2023 On Road Price Lucknow Dec 2026 - ₹12.61L - ZigWheels.com",
   "source": "ZigWheels.com",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcHoxLWxfeFRtZmNIYVdDdzVSZktVSFpmTDNQdmdTX2s5YmxUSE1OTFVnWDhELVY5TlVqNEFHeTlvZ3o3YUV5RGNTM1N0cTNERXZBcy1pMnpNVzhpTEhDMTc5dWZ2NGg0VlhUNE41VzJuNWhZV09lTFhVdTVDOVF0akFlZ05lRWlrblNaRg?oc=5",
-  "date": "Tue, 13 Oct 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Toyota%20Innova%20Crysta%202020-2022%20On%20Road%20Price%20Lucknow%20Dec%20202%20expansion%20real%20estate",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yaUxGcjRnbXNrSHc4UF8yR2p3R092Xy1MNmZBQzRycjBpeU5odm5jX01vNXRPc0tBN2tkX056aWdvTy13M2p0SFZ4Ny1Ec3J3QW5mbjAxRG1iSWlvUGtPSDF5N0FXV0Zkcy1KRy1KZUNtNDdGeDQwOWtjT3M3MFE?oc=5",
+  "date": "Thu, 12 Nov 2026",
+  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Kia%20Seltos%202019-2023%20On%20Road%20Price%20Lucknow%20Dec%202026%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -1387,21 +1447,6 @@
   "stage": "Detected"
  },
  {
-  "name": "Kia Seltos 2019-2023 On Road Price Lucknow Dec 2026",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Kia Seltos 2019-2023 On Road Price Lucknow Dec 2026 - ₹12.61L - ZigWheels.com",
-  "source": "ZigWheels.com",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yaUxGcjRnbXNrSHc4UF8yR2p3R092Xy1MNmZBQzRycjBpeU5odm5jX01vNXRPc0tBN2tkX056aWdvTy13M2p0SFZ4Ny1Ec3J3QW5mbjAxRG1iSWlvUGtPSDF5N0FXV0Zkcy1KRy1KZUNtNDdGeDQwOWtjT3M3MFE?oc=5",
-  "date": "Thu, 12 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Kia%20Seltos%202019-2023%20On%20Road%20Price%20Lucknow%20Dec%202026%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
   "name": "Dhanteras lights up biz with Rs 700 cr festive splash",
   "category": "General retail / office",
   "city": "Lucknow",
@@ -1414,21 +1459,6 @@
   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQb0N2VkFMcVNaZVJyTFRTR3ROY1ZsSERBZGRPOGotdDIxaTJDOVNSdEVQOVhyaWR6LWJZbF90RFFZcU5ueFB4bVhYOGJCQS1OaS02djh1b1RGNWh1WW81NW9rME1aTFZrLUdlSER4bHRmUlc2eHJMZm1EbVYwajR6bnBnY2VQR2hWQjlDRllfZllxUWd5ekxMVm9Bd19FVXJmLTl6U1JXSDhmaFRpYW53aml2QnplVUF3cHliUGtwYy1kR05rOTZv0gHMAUFVX3lxTE5wenNLQnZFeUJJTUpxYklsR1JPOEQ5SkJjSEV3ekVPMXh0QVlNVTJRMDJBaldYNDVPRlI2U3h3MGJkSHBwdVM0cWR0eW1OYTVBc04zOW01bHJseWYwN1ZKd2dkUzI0UERZOW1XNVRHaEJDRWVGdHhQd0FKem41ZlRnNXF0b3h4Tkg2cG9BM21kM1oyeWhKYklZNWF6Y1ZxeUFDX3U2dERVaklyWjZTd21jeDY3WnptMC1CZVZ2MUg1OU5oS1VBejdGU2NKaQ?oc=5",
   "date": "Sat, 07 Nov 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Dhanteras%20lights%20up%20biz%20with%20Rs%20700%20cr%20festive%20splash%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
-  "name": "Peer support helps Type 1 diabetes patients and families cop",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Peer support helps Type 1 diabetes patients and families cope - The Times of India",
-  "source": "The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVlFtSWV5dG4tcC1RUXkycTFsVmdOVndjaWVEQWxUaDlVQjdTMFR3Y1hxRWZiQm9ERjZsbDM4eWNfT2toRVJ2X1FZN0psRGMzT0JBbVlzUGJ2WFBhWmtDTnFzQXA4bXp1SUU0bGN1TUVFamJqQmJ6Q0pmTEhMYWltaEhzRDFVSEMxTWdMVGFNOWpSQW5DZllzTXNkVl90Z1dJUHE5WUdiaHhfdUFJVGUwajYyMHk4RWJ1cUd2Y0czQXNQS1R2R0R3a2Y1MW1oTDhyUXfSAdcBQVVfeXFMUENoa0hYR01KTUJZMXY4aGsxMjlJblZ2ZGdhaXRuOFpYUldWT1dxeFdKazgxQmZxX0F1cE1Nb1R6WHNHaWhGcU4wZnNuaXlTYjBaWFhlaWZTQWFMNUZKRU5fS3dzUHhzd19Ld25kSndUWGsyWEtUNTNvcE93cDdTUTNXNUhEU1JEMFg5d0liSkszRGZ0NC1IbFoteHZlWkhqRXlCeWpLdlkzSVVIS3RfUjEtZkU4UF94SlRzTWRONGZRZUV0Uk1YM2dQS003d3l0Y1lYcU1BQlU?oc=5",
-  "date": "Mon, 30 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Peer%20support%20helps%20Type%201%20diabetes%20patients%20and%20families%20cop%20expansion%20real%20estate",
   "stage": "Detected"
  },
  {
@@ -1459,36 +1489,6 @@
   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaG95bEpHTXZTRjdIa29mdGFCUFdkS3BIdnNOZXJZTVdUMFlWektHRXd0aWdXY1Ayc0F1QUwzUFBRY2RvUlpYTHlLeUtkb1F3dTBQcWlCaHNHOTRIUTBuNDJLZWdLMzBLNV80SUhEVHZKdXkzUmNCOFVsREhDSnN3TUhBSzlBbXFPZEtiVjlKRTZPc1hKanNTeWJ6Y0NsX2liREFYZTZnb0gtXzhvbkZjY1VOV0dqaXp5YXZhdmRieHRyTnFSM2dKWXFqU2dyb191NzJoWmVVNXVhd0hoSVFzRUkzUEFNRXBnZDU2MVYxWXktWlZUMmfSAfsBQVVfeXFMUE54T2xfWFZ4QVJWdThqblFDeWpaZkZQYnMzNlJxcnJjRXJoRGpMYkdFb1FESVB6cGhxUnJfUldTd0J6dDhSWk1PWEVldDlLVXhmaW41OTdGQnhLTXl2VHBSWE5LNzVxLVRuNVRBR0hJVGVzVE1HdFRPajNUMDkwdHJ5cHl5Y0l2NXFaV2RlcG1fM2U3dl9LbC1RRy1UZi04WmkxZGpEakN5elpyZkR0bE01MkxESGJ3YUZLYXB3cTJha2V4bnhNQlc0bnZvWENBazA1YzNzMFNfVWJuaW9ld2FzZkFuRENRSmFGRFVFT1U2a0hDMVRPLUxURmM?oc=5",
   "date": "Mon, 30 Nov 2026",
   "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Progressive%20writers%20gave%20women%20a%20voice%20before%20feminism%20went%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
-  "name": "As price gives no jitters, gold, silver retain glitter",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "As price gives no jitters, gold, silver retain glitter - The Times of India",
-  "source": "The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSWwzenZ6WTh0NURPME92SUpITVh6alRzUGJ6b0EySlQ3eXJyV3FDU0xMQ3lEc3lOUlhKd1pHRUY4UEU4YmRFeW1reGJDSlU2cXl0ZVNsc0dmNWVCN043R3NkOVBGOUhlNi1QWDdFWElIalpaZE9OaldLZ3RxTFh4bEFmTWhrV1o2U0Q4eXJ3NTM1MGMtTzEyUUZXR0JRZThWMC1yMmlRU0w4d2pyb0R3OXpTRXpwY2tUYk8ybGZvc0ZBb0dTdVHSAcsBQVVfeXFMUGJhMUIxMjMyWlRVc1RWYW1XamhVX3BELUdkLXg2cGdOZV9qVU9Sc21FcVhMZm5ZZFNNX2szSHk4N20yRk9qcTIxb195STNrZDJ3WWNlQWF1RHlxem82X093SEpMVFhtb3R1eWl0YzF2MUNnamlTUWRVU2c3SmFXTU9VOFpNTnJQaGtfVnlrSWJXelZhMXpJWG1OemF0V0dSTW5Ka3hyOWlvTWVBQ1hKWGk5Z2c0c0dadDdsTzZBUS00Z1VTVFpVeGwzclU?oc=5",
-  "date": "Thu, 05 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=As%20price%20gives%20no%20jitters%2C%20gold%2C%20silver%20retain%20glitter%20expansion%20real%20estate",
-  "stage": "Detected"
- },
- {
-  "name": "Festive sales lose bang as buyers cut budget, bite online ba",
-  "category": "General retail / office",
-  "city": "Lucknow",
-  "person": "",
-  "budget": "",
-  "space": "",
-  "locality": "Lucknow",
-  "signal": "Festive sales lose bang as buyers cut budget, bite online bait - The Times of India",
-  "source": "The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT0dZbVBOSEVsUDcyRjhzTFZwM0daT0dEaEZWZXFTVmFKZHNXQ19kQ3BqMFYxSFZHbDVkb3huX18yNzIxMmtzbURKeFpXZkJwYl9hbWhUY2hpbFp3Wi1DUnFuSGxMLXpMc2hDTjNBSkFSbUhMLVNjTi1XSjR3ckJIaUVtODZic0J3eHM0Z2cxQmh0RXNYcUdDX2lJMkJtZFk2Zy1kTjlMbmRXd1huTFNGbTljTy1GbFg4bTE5Rm9qREFoRzNLalh2d2xnOEVSYnRZaUHSAdcBQVVfeXFMT1J5Ykc4a2dPWnlMZGxZcnAtZWZWWWdoLTZMTDlWWVpqTlcyMndrQ2I1d0VQS2dIR0tLLTFqb3p2Smo1QVp2T0tOZzJObXRTcnI5TlBTN2NvT1I4TUpaWEEzX21rcGI4M015WUZ6SlA2TlJBMjl5MGI3OFBlMVpxY1MtMVhGYUtOcDY1djFlVTFMU3lpLWcwS3BKN3gwaW1KZnpydk1xZXdqTFdINTFoRHROdnItUVZIWXRNTDlZbE85WFpmUGFxNTFsM0JBYTIwYXpSYnlmNDg?oc=5",
-  "date": "Thu, 05 Nov 2026",
-  "linkedin": "https://www.linkedin.com/search/results/people/?keywords=Festive%20sales%20lose%20bang%20as%20buyers%20cut%20budget%2C%20bite%20online%20ba%20expansion%20real%20estate",
   "stage": "Detected"
  }
 ]
